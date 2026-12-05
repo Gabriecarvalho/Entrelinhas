@@ -6,7 +6,7 @@ A aplicação reúne uma interface web em React, uma API REST em Python com Fast
 
 ## 🎬 Demonstração
 
-> Espaço reservado para o vídeo do projeto em execução. Adicione aqui o vídeo ou um GIF quando estiver gravado.
+![Tela do Entrelinhas](docs/entrelinhas.png)
 
 ## Sumário
 
